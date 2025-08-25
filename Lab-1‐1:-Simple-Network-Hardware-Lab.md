@@ -64,3 +64,18 @@ That will take you into a Live Kali Linux desktop
 If needed:
 Username: kali
 Password: kali
+CNCS Router Config:
+FastEthernet0/0:  
+IP: 192.168.3.1  
+Subnet: 255.255.255.0  
+FastEthernet0/1:  
+IP: 192.168.1.1  
+Subnet: 255.255.255.0  
+Foster Laptop Config:  
+IP: 192.168.3.2  
+Subnet: 255.255.255.0  
+Default Gateway: 192.168.3.1  
+Skiff Server:  
+IP: 192.168.1.1  
+Subnet: 255.255.255.0  
+Defualt Gateway: 192.168.1.1  
