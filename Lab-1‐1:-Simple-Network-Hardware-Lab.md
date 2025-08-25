@@ -6,33 +6,32 @@ In class, working in groups, we will build the following
 
 Equipment:
 
-1841 router will be an 1841 router!
-2960 switches can be small Netgear switches for simplicity
-Laptop/server can be Foster Workstations booted to Kali Linux Thumbdrives 
-Connections
+- 1841 router will be an 1841 router!
+- 2960 switches can be small Netgear switches for simplicity
+- Laptop/server can be Foster Workstations booted to Kali Linux Thumbdrives 
 
-1. Use ethernet cables to connect gear
+Connections  
+1. Use ethernet cables to connect gear  
+use Ethernet ports on the 1841 (and not the Serial ports)  
 
-use Ethernet ports on the 1841 (and not the Serial ports)
-2. Console into the 1841 using a USB console cable and Putty:
+2. Console into the 1841 using a USB console cable and Putty:  
+Plug serial console cable (light blue) into USB port on Workstation  
+Open Device Manager to see what COM port it is using:  
+Connect cable to console port (also light blue) on router  
+Power on switch (plug it in if not already running)  
+Open Putty on Workstation  
+Under Connection - Go to Serial and enter the following   
+Serial Line to Connect: COM port from Step 2  
+Bits per sec    :  9600   
+Data bits       :     8   
+Parity          :  none   
+Stop bits       :     1   
+Flow control    :  none  
+Under Session - Select Serial and change the COM port to the # from Step 2:  
+Click Open - Hit Enter and you should have access!  
 
-Plug serial console cable (light blue) into USB port on Workstation
-Open Device Manager to see what COM port it is using:
-Connect cable to console port (also light blue) on router
-Power on switch (plug it in if not already running)
-Open Putty on Workstation
-Under Connection - Go to Serial and enter the following
-Serial Line to Connect: COM port from Step 2
-Bits per sec    :  9600 
-Data bits       :     8 
-Parity          :  none 
-Stop bits       :     1 
-Flow control    :  none
-Under Session - Select Serial and change the COM port to the # from Step 2:
-Click Open - Hit Enter and you should have access!
-3. Subnet for Foster is 192.168.3.0/24 
-
-Subnet for Skiff is 192.168.1.0/24
+3. Subnet for Foster is 192.168.3.0/24  
+Subnet for Skiff is 192.168.1.0/24  
 
 4. Configure appropriate IP's on the router FastEthernet Interfaces
 
@@ -40,8 +39,7 @@ Subnet for Skiff is 192.168.1.0/24
 
 6. Ping server from laptop
 
-Take notes for your tech journal - we will be consoling into Cisco gear often!
-
+Take notes for your tech journal - we will be consoling into Cisco gear often!  
 Submit: screenshot of successful ping
 
  
