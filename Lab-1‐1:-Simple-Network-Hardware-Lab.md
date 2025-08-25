@@ -64,6 +64,8 @@ That will take you into a Live Kali Linux desktop
 If needed:
 Username: kali
 Password: kali
+
+
 CNCS Router Config:
 FastEthernet0/0:  
 IP: 192.168.3.1  
