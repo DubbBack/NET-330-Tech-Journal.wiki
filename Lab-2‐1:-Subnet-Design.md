@@ -3,10 +3,10 @@ Tech Journal Entry for Lab 2-1 Subnet Design
 Commands to navigate different modes on a Cisco Switch/Router (enable, config t...) and how you know what mode you are in  
 To enable a device hit enter then type enable the (>) symbol should change to this (#)  
 Next to enter config mode type config and hit enter twice should now be seeing (config)#  
-To enter interface config mode type (config)# interface and you should now be seeing (config-if)#
-To enter interface range configuration mode type (config)# interface range FastEthernet 0/x-y 
+To enter interface config mode type (config)# interface and you should now be seeing (config-if)#  
+To enter interface range configuration mode type (config)# interface range FastEthernet 0/x-y  
   
-Commands to create VLANS on switch
+Commands to create VLANS on switch  
 to create a vlan on a switch in (config) mode type vlan x  
 then type (config-vlan)# name abcde
 
