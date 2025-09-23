@@ -46,16 +46,21 @@ Define appropriate VLANs
 > vlan name: Clinic  
 > vlan number: 20  
 > vlan name: Admin  
-Assign access ports so that there are interfaces for both VLANs on switch  
-Configure Trunk Ports
-Save Configuration
-Attach PC’s to edge switches
-Use Foster workstations booted to Kali
-Set the proper IP and Subnet Mask
-Deliverable - Clinic PC on North can ping Admin PC on South
-Screenshot/Photo
-Deliverable - Notes
-Any new Cisco configuration commands you learned (e.g. hostname, trunking, adding vlans…)
-Any troubleshooting/issues you ran into and how they resolved
-Can add to Tech Journal
 
+Assign access ports so that there are interfaces for both VLANs on switch  
+Commands:  
+interface fast0/1. 
+ switchport mode access  
+ switchport access vlan 10  
+
+interface fast0/2  
+ switchport mode access. 
+ switchport access vlan 20. 
+
+Configure Trunk Ports  
+Commands:  
+interface gig0/1  
+ switchport trunk encapsulation dot1q  
+ switchport mode trunk  
+
+Save Configuration.
