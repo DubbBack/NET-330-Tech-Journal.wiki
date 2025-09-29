@@ -27,7 +27,7 @@ interface fastethernet 0/0
 ip nat outside  
 exit  
 ## Create Address Pool  
-BTR(config)#ip nat pool test 219.93.144.120 219.93.144.120 netmask 255.0.0.0  
+BTR(config)#ip nat pool test 219.93.144.120 219.93.144.120 netmask 255.255.255.0  
 ## Create an access-list  
 BTR(config)#access-list 1 permit 192.168.0.0 0.0.0.255
 ## Assign pool and access rule to interface with nat statement  
@@ -51,7 +51,7 @@ ip address 219.93.144.1 255.255.255.0
 no shutdown  
 exit  
 ### Configure Routing  
-CCBR(config)#ip route 192.168.7.0 255.0.0.0 219.93.144.0  
+CCBR(config)#ip route 192.168.7.0 255.255.255.0 219.93.144.0  
 You want Internet users to be able to access your internal Public web server - but it is using a private address  
 Pub Web Server is assigned a 192.168.7.0/24 address - but needs to be reached on a 219.93.144.0 address by BT server  
 ### Configure Static NAT on CC Border Router  
